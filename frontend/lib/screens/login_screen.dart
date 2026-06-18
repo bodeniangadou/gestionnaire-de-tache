@@ -42,12 +42,12 @@ class _LoginScreenState extends State<LoginScreen> {
                     const Icon(Icons.check_circle_rounded,
                         size: 64, color: Color(0xFF6C63FF)),
                     const SizedBox(height: 8),
-                    const Text('TaskChic',
+                    const Text('Gestionnaire de Taches',
                         style: TextStyle(
                             fontSize: 28,
                             fontWeight: FontWeight.bold,
                             color: Color(0xFF6C63FF))),
-                    const Text('Gerez vos taches avec style',
+                    const Text('Gerez bien  vos taches et visionner ceux des autres utilisateurs  ',
                         style: TextStyle(color: Colors.grey)),
                     const SizedBox(height: 28),
                     TextField(

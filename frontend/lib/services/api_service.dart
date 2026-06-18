@@ -6,7 +6,7 @@ import '../models/task_model.dart';
 import '../models/user_model.dart';
 
 class ApiService {
-  // Détection dynamique de l'URL du serveur
+
   static String get baseUrl {
     if (kIsWeb) {
       return 'http://localhost:8080/api';
@@ -102,7 +102,6 @@ class ApiService {
     throw Exception('Erreur toggle');
   }
 
-  // ======== USERS ========
   static Future<List<UserModel>> getAllUsers() async {
     final res = await http.get(Uri.parse('$baseUrl/users'));
     if (res.statusCode == 200) {

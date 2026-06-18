@@ -40,7 +40,7 @@ class _HomeScreenState extends State<HomeScreen>
         title: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Text('TaskChic',
+            const Text('Gestionnaire de Taches',
                 style: TextStyle(
                     fontWeight: FontWeight.bold, color: Colors.white)),
             Text('Bonjour, ${auth.user?.username ?? ''} !',
